@@ -16,7 +16,7 @@ sections:
     content:
       title:
       text: |
-        This is the corresponding website to the publication [Multi-omic characterization of human sural nerves across polyneuropathies](https://doi.org/10.1038/s41467-025-62964-8) by Heming et al, *Nature Communications*,  August 2025.
+        This is the corresponding website to the publication [Multi-omic identification of perineurial hyperplasia and lipid-associated nerve macrophages in human polyneuropathies](https://doi.org/10.1038/s41467-025-62964-8) by Heming et al, *Nature Communications*,  August 2025.
 
         We present a large scale single cell transcriptional and spatial atlas of human peripheral nerves in health and disease (polyneuropathies).
         Interactive visualizations of the single nuclei sural nerve dataset and the spatial transcriptomics data (Xenium) can be found below.
