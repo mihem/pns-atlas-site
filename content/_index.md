@@ -16,14 +16,15 @@ sections:
     content:
       title:
       text: |
-        This is the corresponding website to the publication [Multi-omic identification of perineurial hyperplasia and lipid-associated nerve macrophages in human polyneuropathies](https://doi.org/10.1038/s41467-025-62964-8) by Heming et al, *Nature Communications*,  August 2025.
+        A large-scale single-cell transcriptional and spatial atlas of human peripheral nerves in health and disease (polyneuropathies). Interactive visualizations of the snRNA-seq and Xenium spatial transcriptomics data are available below.
 
-        We present a large scale single cell transcriptional and spatial atlas of human peripheral nerves in health and disease (polyneuropathies).
-        Interactive visualizations of the single nuclei sural nerve dataset and the spatial transcriptomics data (Xenium) can be found below.
+        {{< icon name="book-open" pack="fas" >}} **Publication** — [Multi-omic identification of perineurial hyperplasia and lipid-associated nerve macrophages in human polyneuropathies](https://doi.org/10.1038/s41467-025-62964-8), Heming et al., *Nature Communications*, 2025
 
-        The code used for the analysis can be found on [GitHub](https://github.com/mihem/sural_atlas) and has been archived on [Zenodo](https://zenodo.org/records/15750104).
-        The raw sequencing data are available in GEO [GSE285983](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285983) and [GSE285984](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285984).
-        To reproduce the figures, we created a [Quarto document](https://mihem.github.io/pns_atlas/), which automatically downloads all relevant data from *Zenodo*.
+        {{< icon name="code" pack="fas" >}} **Code** — [GitHub](https://github.com/mihem/sural_atlas) | archived on [Zenodo](https://zenodo.org/records/15750104)
+
+        {{< icon name="database" pack="fas" >}} **Raw data** — GEO [GSE285983](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285983) | [GSE285984](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285984)
+
+        {{< icon name="chart-bar" pack="fas" >}} **Reproducibility** — [Quarto document](https://mihem.github.io/pns_atlas/) with automatic data download from Zenodo
 
   - block: collection
     id: datasets
