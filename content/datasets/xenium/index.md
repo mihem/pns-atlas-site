@@ -1,6 +1,6 @@
 ---
 date: "2024-04-28T00:00:00Z"
-external_link: https://osmzhlab.uni-muenster.de/shiny/cerebro_pns_atlas_nexus/?dataset=Sural%20nerve%20Xenium&page=spatial
+external_link: https://osmzhlab.uni-muenster.de/shiny/cerebro_pns_atlas/?dataset=Sural%20nerve%20Xenium&page=spatial
 image:
   caption: Xenium spatial transcriptomics of human sural nerves in CerebroNexus
   focal_point: Smart
