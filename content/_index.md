@@ -32,7 +32,7 @@ sections:
       title: Datasets
       subtitle:
       text:
-      count: 5
+      count: 2
       filters:
         author: ''
         category: ''
